@@ -44,11 +44,11 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.ServiceBus.Transmitter" Version="11.0.4062" />
+        <PackageReference Include="Soenneker.ServiceBus.Transmitter" Version="11.0.4063" />
     </ItemGroup>
     <ItemGroup>
     </ItemGroup>
     <ItemGroup>
-        <PackageReference Include="Soenneker.ServiceBus.Receptor" Version="11.0.2121" />
+        <PackageReference Include="Soenneker.ServiceBus.Receptor" Version="11.0.2122" />
     </ItemGroup>
 </Project>
