@@ -49,6 +49,6 @@
     <ItemGroup>
     </ItemGroup>
     <ItemGroup>
-        <PackageReference Include="Soenneker.ServiceBus.Receptor" Version="11.0.2135" />
+        <PackageReference Include="Soenneker.ServiceBus.Receptor" Version="11.0.2136" />
     </ItemGroup>
 </Project>
