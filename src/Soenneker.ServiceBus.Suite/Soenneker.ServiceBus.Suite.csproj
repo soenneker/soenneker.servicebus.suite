@@ -44,7 +44,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.ServiceBus.Transmitter" Version="11.0.4103" />
+        <PackageReference Include="Soenneker.ServiceBus.Transmitter" Version="11.0.4104" />
     </ItemGroup>
     <ItemGroup>
     </ItemGroup>
